@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.testng.TESTNG_CONTAINER"/>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/auto-service-annotations-1.1.1.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/auto-service-annotations-1.1.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/byte-buddy-1.18.4.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/byte-buddy-1.18.4-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/commons-io-2.21.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/error_prone_annotations-2.41.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/error_prone_annotations-2.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/extentreports-2.05.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/failureaccess-1.0.3.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/failureaccess-1.0.3-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/guava-33.5.0-jre.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/guava-33.5.0-jre-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/j2objc-annotations-3.1.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/j2objc-annotations-3.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/jspecify-1.0.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/jspecify-1.0.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opencsv-2.3.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-api-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-api-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-common-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-common-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-context-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-context-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-exporter-logging-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-exporter-logging-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-common-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-common-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-extension-autoconfigure-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-extension-autoconfigure-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-extension-autoconfigure-spi-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-logs-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-logs-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-metrics-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-metrics-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-trace-1.58.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/opentelemetry-sdk-trace-1.58.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-api-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-api-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-chrome-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-chrome-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-chromium-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-chromium-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-devtools-v142-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-devtools-v142-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-devtools-v143-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-devtools-v143-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-devtools-v144-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-devtools-v144-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-edge-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-edge-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-firefox-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-firefox-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-http-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-http-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-ie-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-ie-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-java-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-java-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-json-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-json-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-manager-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-manager-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-os-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-os-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-remote-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-remote-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-safari-driver-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-safari-driver-4.40.0-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-support-4.40.0.jar"/>
+	<classpathentry kind="lib" path="D:/Selenium 4.40/Selenium WebDrivers Jars/selenium-support-4.40.0-sources.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
